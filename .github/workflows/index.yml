@@ -1,0 +1,47 @@
+name: Index
+
+# Pull requests: check every plugin and theme the way WhatsZori will.
+# main: check again, rebuild index.json, sign it and commit it if anything changed.
+on:
+  pull_request:
+  push:
+    branches: [main]
+    paths-ignore: ['index.json', 'index.json.sig']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  index:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          # the whole history, for the "updated" dates
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - name: Check
+        run: node scripts/build-index.mjs --check
+      - name: Build and sign
+        if: github.event_name != 'pull_request'
+        env:
+          MARKETPLACE_INDEX_KEY: ${{ secrets.MARKETPLACE_INDEX_KEY }}
+        run: |
+          if [ -z "$MARKETPLACE_INDEX_KEY" ]; then
+            echo "::error::The MARKETPLACE_INDEX_KEY secret isn't set, so the index can't be signed."
+            exit 1
+          fi
+          node scripts/build-index.mjs
+      - name: Commit
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "whatszori-marketplace"
+          git config user.email "marketplace@users.noreply.github.com"
+          git add index.json index.json.sig
+          if git diff --cached --quiet; then echo "index unchanged"; exit 0; fi
+          git commit -m "update the index"
+          git push
