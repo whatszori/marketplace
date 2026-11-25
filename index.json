@@ -1,0 +1,157 @@
+{
+  "version": 1,
+  "generated": "2026-11-25T23:17:26+06:00",
+  "base": "https://raw.githubusercontent.com/whatszori/marketplace/main",
+  "items": [
+    {
+      "kind": "plugin",
+      "id": "chat-insights",
+      "name": "Chat Insights",
+      "version": "2.0.0",
+      "description": "Stats for any chat (who writes most, when, top words and emoji), bookmarks for messages, highlighted words and a grayscale tool for the photo editor.",
+      "author": "WhatsZori",
+      "repo": "https://github.com/whatszori/WhatsZori/tree/main/examples/plugins/chat-insights",
+      "tags": [
+        "stats",
+        "bookmarks",
+        "productivity"
+      ],
+      "minAppVersion": "0.1.0",
+      "screenshots": [],
+      "permissions": [
+        "messages",
+        "notifications",
+        "clipboard"
+      ],
+      "network": [],
+      "dir": "plugins/chat-insights/files",
+      "files": [
+        {
+          "path": "icon.svg",
+          "size": 333,
+          "sha256": "de9ebcc900aa3b542f45e69883f37445ee3fcc55c6d8abcc51c220ae2805906f"
+        },
+        {
+          "path": "index.js",
+          "size": 16539,
+          "sha256": "f81e6f6de263380577a3bc80920aa7c26830b9b625afc8c8426ff97e0de4a22b"
+        },
+        {
+          "path": "manifest.json",
+          "size": 1208,
+          "sha256": "ec8308d3ba308a219fb400689b22a8f1dfb94e193f7f0f8a1786b8b3c82c9c17"
+        },
+        {
+          "path": "signature.json",
+          "size": 161,
+          "sha256": "4e95768d5b5153438af68613a8b1dd2a3e20f4278511d2e29a44582577669428"
+        }
+      ],
+      "updated": "2026-11-25T23:17:26+06:00",
+      "key": "9f0a eff5 cfc2 9b5c",
+      "apiVersion": 2,
+      "icon": "https://raw.githubusercontent.com/whatszori/marketplace/main/plugins/chat-insights/files/icon.svg"
+    },
+    {
+      "kind": "plugin",
+      "id": "weather",
+      "name": "Weather",
+      "version": "1.0.0",
+      "description": "The weather for your city in a panel, and a command that puts it into the message box. Runs sandboxed.",
+      "author": "WhatsZori",
+      "repo": "https://github.com/whatszori/WhatsZori/tree/main/examples/plugins/weather",
+      "tags": [
+        "weather",
+        "sandboxed"
+      ],
+      "screenshots": [],
+      "permissions": [
+        "network",
+        "composer"
+      ],
+      "network": [
+        "api.open-meteo.com",
+        "geocoding-api.open-meteo.com"
+      ],
+      "dir": "plugins/weather/files",
+      "files": [
+        {
+          "path": "icon.svg",
+          "size": 277,
+          "sha256": "e774d6bc97aba500208ab2f7a9471eb4483c6aed2d83e22bf177f1b55dfb749a"
+        },
+        {
+          "path": "index.js",
+          "size": 5389,
+          "sha256": "fc1c7899fcf10a35bfce67486981df7aa58daf9052626d4a821d0c836fcf78b7"
+        },
+        {
+          "path": "manifest.json",
+          "size": 889,
+          "sha256": "849d354907f8ddff19ffeeac951140168715866af1fe37e3810382fa4fb70051"
+        },
+        {
+          "path": "signature.json",
+          "size": 161,
+          "sha256": "405e97836a3317a61744150c935e6447aa79bab0a1b3f9c4d765afeedc9b032e"
+        }
+      ],
+      "updated": "2026-11-25T23:17:26+06:00",
+      "key": "9f0a eff5 cfc2 9b5c",
+      "apiVersion": 2,
+      "sandbox": true,
+      "icon": "https://raw.githubusercontent.com/whatszori/marketplace/main/plugins/weather/files/icon.svg"
+    },
+    {
+      "kind": "theme",
+      "id": "ocean",
+      "name": "Ocean",
+      "version": "1.0.0",
+      "description": "Deep blue accent with a wave pattern behind messages. An example theme folder.",
+      "author": "WhatsZori",
+      "repo": "https://github.com/whatszori/WhatsZori/tree/main/examples/themes/ocean",
+      "tags": [
+        "blue",
+        "pattern"
+      ],
+      "screenshots": [],
+      "permissions": [],
+      "network": [],
+      "dir": "themes/ocean/files",
+      "files": [
+        {
+          "path": "manifest.json",
+          "size": 717,
+          "sha256": "9e430b62de6e8ec7a19929151a34f6c5518de0f86648b433617f12fae95d3cd1"
+        },
+        {
+          "path": "palette.css",
+          "size": 245,
+          "sha256": "548b9007a929c9f12290b417a1bae4b9d286db6061e30f1dde3838a8ef1cd4d8"
+        },
+        {
+          "path": "parts/round.css",
+          "size": 38,
+          "sha256": "0075ebac0086ecdbd19c1ca05ca2d6416066ef443f53c5954019731c247df842"
+        },
+        {
+          "path": "parts/waves-dark.svg",
+          "size": 206,
+          "sha256": "847c47ad0591683049a50e42978f619a7049594f4a5ec852886ad310fd7df3d1"
+        },
+        {
+          "path": "parts/waves.css",
+          "size": 263,
+          "sha256": "a1b5f51cfec28f616998ef8b6dc770103d56239194ef3c425c6ad9256f6de416"
+        },
+        {
+          "path": "parts/waves.svg",
+          "size": 206,
+          "sha256": "424207addfd03549012a6f684183534bf0eb8806da2abddb71b6d542895a2fef"
+        }
+      ],
+      "updated": "2026-11-25T23:17:26+06:00",
+      "icon": "https://raw.githubusercontent.com/whatszori/marketplace/main/themes/ocean/icon.svg"
+    }
+  ]
+}
