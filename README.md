@@ -1,5 +1,7 @@
 # WhatsZori Marketplace
 
+[![Index](https://github.com/whatszori/marketplace/actions/workflows/index.yml/badge.svg)](https://github.com/whatszori/marketplace/actions/workflows/index.yml)
+
 The plugins and themes you see in WhatsZori under **Settings → Marketplace**. Everything here is
 checked by CI before it's listed, and WhatsZori checks it again when it installs it:
 
