@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated": "2026-11-25T23:17:26+06:00",
+  "generated": "2026-11-28T12:12:28+06:00",
   "base": "https://raw.githubusercontent.com/whatszori/marketplace/main",
   "items": [
     {
@@ -51,6 +51,60 @@
       "key": "9f0a eff5 cfc2 9b5c",
       "apiVersion": 2,
       "icon": "https://raw.githubusercontent.com/whatszori/marketplace/main/plugins/chat-insights/files/icon.svg"
+    },
+    {
+      "kind": "plugin",
+      "id": "translate",
+      "name": "Translate",
+      "version": "1.0.0",
+      "description": "Translate a message from its menu; the translation shows under it. Only the message you pick is sent to the translator (Google, or DeepL with your own key). Runs sandboxed.",
+      "author": "WhatsZori",
+      "repo": "https://github.com/whatszori/WhatsZori/tree/main/examples/plugins/translate",
+      "tags": [
+        "translate",
+        "language",
+        "sandboxed"
+      ],
+      "minAppVersion": "0.2.0",
+      "screenshots": [],
+      "permissions": [
+        "messages",
+        "network",
+        "clipboard"
+      ],
+      "network": [
+        "translate.googleapis.com",
+        "api-free.deepl.com",
+        "api.deepl.com"
+      ],
+      "dir": "plugins/translate/files",
+      "files": [
+        {
+          "path": "icon.svg",
+          "size": 431,
+          "sha256": "9fc38822b906ff1003dedb7adf51e9e896252beda8784f2332cadb4f7f83ccb2"
+        },
+        {
+          "path": "index.js",
+          "size": 4643,
+          "sha256": "7746cf3c1e1a9e25e47cdde2b74098a744566c3c34521b8202ee7b91758b75fd"
+        },
+        {
+          "path": "manifest.json",
+          "size": 2156,
+          "sha256": "c942d19424708504c81fb87495c6218e0f8f938022349ec6d1c4f03142591e77"
+        },
+        {
+          "path": "signature.json",
+          "size": 161,
+          "sha256": "f9fb7ef016d215212aaf8f53d20f64d0feb1933aee51e456fcd03bd5bc3671c1"
+        }
+      ],
+      "updated": "2026-11-28T12:12:28+06:00",
+      "key": "9f0a eff5 cfc2 9b5c",
+      "apiVersion": 2,
+      "sandbox": true,
+      "icon": "https://raw.githubusercontent.com/whatszori/marketplace/main/plugins/translate/files/icon.svg"
     },
     {
       "kind": "plugin",
